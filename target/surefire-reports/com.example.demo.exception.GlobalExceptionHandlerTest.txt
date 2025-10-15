@@ -1,0 +1,30 @@
+-------------------------------------------------------------------------------
+Test set: com.example.demo.exception.GlobalExceptionHandlerTest
+-------------------------------------------------------------------------------
+Tests run: 9, Failures: 1, Errors: 1, Skipped: 0, Time elapsed: 0.167 s <<< FAILURE! -- in com.example.demo.exception.GlobalExceptionHandlerTest
+com.example.demo.exception.GlobalExceptionHandlerTest.shouldHandleMethodArgumentNotValidExceptionSuccessfully -- Time elapsed: 0.042 s <<< ERROR!
+java.lang.NullPointerException: Cannot invoke "org.springframework.core.MethodParameter.getParameterIndex()" because "this.parameter" is null
+	at org.springframework.web.bind.MethodArgumentNotValidException.getMessage(MethodArgumentNotValidException.java:95)
+	at com.example.demo.exception.GlobalExceptionHandler.handleValidationExceptions(GlobalExceptionHandler.java:44)
+	at com.example.demo.exception.GlobalExceptionHandlerTest.shouldHandleMethodArgumentNotValidExceptionSuccessfully(GlobalExceptionHandlerTest.java:82)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+com.example.demo.exception.GlobalExceptionHandlerTest.shouldHandleNullExceptionGracefully -- Time elapsed: 0.002 s <<< FAILURE!
+org.opentest4j.AssertionFailedError: Unexpected exception thrown: java.lang.NullPointerException: Cannot invoke "java.lang.RuntimeException.getMessage()" because "ex" is null
+	at org.junit.jupiter.api.AssertionFailureBuilder.build(AssertionFailureBuilder.java:152)
+	at org.junit.jupiter.api.AssertDoesNotThrow.createAssertionFailedError(AssertDoesNotThrow.java:84)
+	at org.junit.jupiter.api.AssertDoesNotThrow.assertDoesNotThrow(AssertDoesNotThrow.java:53)
+	at org.junit.jupiter.api.AssertDoesNotThrow.assertDoesNotThrow(AssertDoesNotThrow.java:36)
+	at org.junit.jupiter.api.Assertions.assertDoesNotThrow(Assertions.java:3199)
+	at com.example.demo.exception.GlobalExceptionHandlerTest.shouldHandleNullExceptionGracefully(GlobalExceptionHandlerTest.java:211)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+Caused by: java.lang.NullPointerException: Cannot invoke "java.lang.RuntimeException.getMessage()" because "ex" is null
+	at com.example.demo.exception.GlobalExceptionHandler.handleRuntimeException(GlobalExceptionHandler.java:28)
+	at com.example.demo.exception.GlobalExceptionHandlerTest.lambda$shouldHandleNullExceptionGracefully$0(GlobalExceptionHandlerTest.java:212)
+	at org.junit.jupiter.api.AssertDoesNotThrow.assertDoesNotThrow(AssertDoesNotThrow.java:49)
+	... 6 more
+

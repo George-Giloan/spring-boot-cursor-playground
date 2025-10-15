@@ -1,0 +1,12 @@
+C:\dev_space\projects\cursor\spring-boot-app\src\main\java\com\example\demo\controller\ProductController.java
+C:\dev_space\projects\cursor\spring-boot-app\src\main\java\com\example\demo\controller\UserController.java
+C:\dev_space\projects\cursor\spring-boot-app\src\main\java\com\example\demo\DemoApplication.java
+C:\dev_space\projects\cursor\spring-boot-app\src\main\java\com\example\demo\entity\Product.java
+C:\dev_space\projects\cursor\spring-boot-app\src\main\java\com\example\demo\entity\User.java
+C:\dev_space\projects\cursor\spring-boot-app\src\main\java\com\example\demo\exception\ErrorResponse.java
+C:\dev_space\projects\cursor\spring-boot-app\src\main\java\com\example\demo\exception\GlobalExceptionHandler.java
+C:\dev_space\projects\cursor\spring-boot-app\src\main\java\com\example\demo\filter\RequestResponseLoggingFilter.java
+C:\dev_space\projects\cursor\spring-boot-app\src\main\java\com\example\demo\repository\ProductRepository.java
+C:\dev_space\projects\cursor\spring-boot-app\src\main\java\com\example\demo\repository\UserRepository.java
+C:\dev_space\projects\cursor\spring-boot-app\src\main\java\com\example\demo\service\ProductService.java
+C:\dev_space\projects\cursor\spring-boot-app\src\main\java\com\example\demo\service\UserService.java

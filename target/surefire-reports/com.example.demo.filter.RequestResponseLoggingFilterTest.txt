@@ -1,0 +1,148 @@
+-------------------------------------------------------------------------------
+Test set: com.example.demo.filter.RequestResponseLoggingFilterTest
+-------------------------------------------------------------------------------
+Tests run: 12, Failures: 0, Errors: 12, Skipped: 0, Time elapsed: 0.140 s <<< FAILURE! -- in com.example.demo.filter.RequestResponseLoggingFilterTest
+com.example.demo.filter.RequestResponseLoggingFilterTest.shouldLogErrorStatusCodesCorrectly -- Time elapsed: 0.127 s <<< ERROR!
+java.lang.IllegalStateException: Could not access method or field: Can not set static final org.slf4j.Logger field com.example.demo.filter.RequestResponseLoggingFilter.log to org.slf4j.Logger$MockitoMock$v8JLeMl1
+	at org.springframework.util.ReflectionUtils.handleReflectionException(ReflectionUtils.java:107)
+	at org.springframework.util.ReflectionUtils.setField(ReflectionUtils.java:654)
+	at org.springframework.test.util.ReflectionTestUtils.setField(ReflectionTestUtils.java:203)
+	at org.springframework.test.util.ReflectionTestUtils.setField(ReflectionTestUtils.java:108)
+	at org.springframework.test.util.ReflectionTestUtils.setField(ReflectionTestUtils.java:92)
+	at com.example.demo.filter.RequestResponseLoggingFilterTest.setUp(RequestResponseLoggingFilterTest.java:47)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+com.example.demo.filter.RequestResponseLoggingFilterTest.shouldLogProcessingTime -- Time elapsed: 0.001 s <<< ERROR!
+java.lang.IllegalStateException: Could not access method or field: Can not set static final org.slf4j.Logger field com.example.demo.filter.RequestResponseLoggingFilter.log to org.slf4j.Logger$MockitoMock$v8JLeMl1
+	at org.springframework.util.ReflectionUtils.handleReflectionException(ReflectionUtils.java:107)
+	at org.springframework.util.ReflectionUtils.setField(ReflectionUtils.java:654)
+	at org.springframework.test.util.ReflectionTestUtils.setField(ReflectionTestUtils.java:203)
+	at org.springframework.test.util.ReflectionTestUtils.setField(ReflectionTestUtils.java:108)
+	at org.springframework.test.util.ReflectionTestUtils.setField(ReflectionTestUtils.java:92)
+	at com.example.demo.filter.RequestResponseLoggingFilterTest.setUp(RequestResponseLoggingFilterTest.java:47)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+com.example.demo.filter.RequestResponseLoggingFilterTest.shouldHandlePutMethodCorrectly -- Time elapsed: 0.002 s <<< ERROR!
+java.lang.IllegalStateException: Could not access method or field: Can not set static final org.slf4j.Logger field com.example.demo.filter.RequestResponseLoggingFilter.log to org.slf4j.Logger$MockitoMock$v8JLeMl1
+	at org.springframework.util.ReflectionUtils.handleReflectionException(ReflectionUtils.java:107)
+	at org.springframework.util.ReflectionUtils.setField(ReflectionUtils.java:654)
+	at org.springframework.test.util.ReflectionTestUtils.setField(ReflectionTestUtils.java:203)
+	at org.springframework.test.util.ReflectionTestUtils.setField(ReflectionTestUtils.java:108)
+	at org.springframework.test.util.ReflectionTestUtils.setField(ReflectionTestUtils.java:92)
+	at com.example.demo.filter.RequestResponseLoggingFilterTest.setUp(RequestResponseLoggingFilterTest.java:47)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+com.example.demo.filter.RequestResponseLoggingFilterTest.shouldSkipLoggingForActuatorEndpoints -- Time elapsed: 0.001 s <<< ERROR!
+java.lang.IllegalStateException: Could not access method or field: Can not set static final org.slf4j.Logger field com.example.demo.filter.RequestResponseLoggingFilter.log to org.slf4j.Logger$MockitoMock$v8JLeMl1
+	at org.springframework.util.ReflectionUtils.handleReflectionException(ReflectionUtils.java:107)
+	at org.springframework.util.ReflectionUtils.setField(ReflectionUtils.java:654)
+	at org.springframework.test.util.ReflectionTestUtils.setField(ReflectionTestUtils.java:203)
+	at org.springframework.test.util.ReflectionTestUtils.setField(ReflectionTestUtils.java:108)
+	at org.springframework.test.util.ReflectionTestUtils.setField(ReflectionTestUtils.java:92)
+	at com.example.demo.filter.RequestResponseLoggingFilterTest.setUp(RequestResponseLoggingFilterTest.java:47)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+com.example.demo.filter.RequestResponseLoggingFilterTest.shouldHandleNestedPathsCorrectly -- Time elapsed: 0 s <<< ERROR!
+java.lang.IllegalStateException: Could not access method or field: Can not set static final org.slf4j.Logger field com.example.demo.filter.RequestResponseLoggingFilter.log to org.slf4j.Logger$MockitoMock$v8JLeMl1
+	at org.springframework.util.ReflectionUtils.handleReflectionException(ReflectionUtils.java:107)
+	at org.springframework.util.ReflectionUtils.setField(ReflectionUtils.java:654)
+	at org.springframework.test.util.ReflectionTestUtils.setField(ReflectionTestUtils.java:203)
+	at org.springframework.test.util.ReflectionTestUtils.setField(ReflectionTestUtils.java:108)
+	at org.springframework.test.util.ReflectionTestUtils.setField(ReflectionTestUtils.java:92)
+	at com.example.demo.filter.RequestResponseLoggingFilterTest.setUp(RequestResponseLoggingFilterTest.java:47)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+com.example.demo.filter.RequestResponseLoggingFilterTest.shouldLogDifferentHttpMethodsCorrectly -- Time elapsed: 0.001 s <<< ERROR!
+java.lang.IllegalStateException: Could not access method or field: Can not set static final org.slf4j.Logger field com.example.demo.filter.RequestResponseLoggingFilter.log to org.slf4j.Logger$MockitoMock$v8JLeMl1
+	at org.springframework.util.ReflectionUtils.handleReflectionException(ReflectionUtils.java:107)
+	at org.springframework.util.ReflectionUtils.setField(ReflectionUtils.java:654)
+	at org.springframework.test.util.ReflectionTestUtils.setField(ReflectionTestUtils.java:203)
+	at org.springframework.test.util.ReflectionTestUtils.setField(ReflectionTestUtils.java:108)
+	at org.springframework.test.util.ReflectionTestUtils.setField(ReflectionTestUtils.java:92)
+	at com.example.demo.filter.RequestResponseLoggingFilterTest.setUp(RequestResponseLoggingFilterTest.java:47)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+com.example.demo.filter.RequestResponseLoggingFilterTest.shouldLogRequestAndResponseForValidPath -- Time elapsed: 0.001 s <<< ERROR!
+java.lang.IllegalStateException: Could not access method or field: Can not set static final org.slf4j.Logger field com.example.demo.filter.RequestResponseLoggingFilter.log to org.slf4j.Logger$MockitoMock$v8JLeMl1
+	at org.springframework.util.ReflectionUtils.handleReflectionException(ReflectionUtils.java:107)
+	at org.springframework.util.ReflectionUtils.setField(ReflectionUtils.java:654)
+	at org.springframework.test.util.ReflectionTestUtils.setField(ReflectionTestUtils.java:203)
+	at org.springframework.test.util.ReflectionTestUtils.setField(ReflectionTestUtils.java:108)
+	at org.springframework.test.util.ReflectionTestUtils.setField(ReflectionTestUtils.java:92)
+	at com.example.demo.filter.RequestResponseLoggingFilterTest.setUp(RequestResponseLoggingFilterTest.java:47)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+com.example.demo.filter.RequestResponseLoggingFilterTest.shouldHandleDeleteMethodCorrectly -- Time elapsed: 0 s <<< ERROR!
+java.lang.IllegalStateException: Could not access method or field: Can not set static final org.slf4j.Logger field com.example.demo.filter.RequestResponseLoggingFilter.log to org.slf4j.Logger$MockitoMock$v8JLeMl1
+	at org.springframework.util.ReflectionUtils.handleReflectionException(ReflectionUtils.java:107)
+	at org.springframework.util.ReflectionUtils.setField(ReflectionUtils.java:654)
+	at org.springframework.test.util.ReflectionTestUtils.setField(ReflectionTestUtils.java:203)
+	at org.springframework.test.util.ReflectionTestUtils.setField(ReflectionTestUtils.java:108)
+	at org.springframework.test.util.ReflectionTestUtils.setField(ReflectionTestUtils.java:92)
+	at com.example.demo.filter.RequestResponseLoggingFilterTest.setUp(RequestResponseLoggingFilterTest.java:47)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+com.example.demo.filter.RequestResponseLoggingFilterTest.shouldSkipLoggingForStaticResources -- Time elapsed: 0 s <<< ERROR!
+java.lang.IllegalStateException: Could not access method or field: Can not set static final org.slf4j.Logger field com.example.demo.filter.RequestResponseLoggingFilter.log to org.slf4j.Logger$MockitoMock$v8JLeMl1
+	at org.springframework.util.ReflectionUtils.handleReflectionException(ReflectionUtils.java:107)
+	at org.springframework.util.ReflectionUtils.setField(ReflectionUtils.java:654)
+	at org.springframework.test.util.ReflectionTestUtils.setField(ReflectionTestUtils.java:203)
+	at org.springframework.test.util.ReflectionTestUtils.setField(ReflectionTestUtils.java:108)
+	at org.springframework.test.util.ReflectionTestUtils.setField(ReflectionTestUtils.java:92)
+	at com.example.demo.filter.RequestResponseLoggingFilterTest.setUp(RequestResponseLoggingFilterTest.java:47)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+com.example.demo.filter.RequestResponseLoggingFilterTest.shouldHandleQueryParametersInURICorrectly -- Time elapsed: 0 s <<< ERROR!
+java.lang.IllegalStateException: Could not access method or field: Can not set static final org.slf4j.Logger field com.example.demo.filter.RequestResponseLoggingFilter.log to org.slf4j.Logger$MockitoMock$v8JLeMl1
+	at org.springframework.util.ReflectionUtils.handleReflectionException(ReflectionUtils.java:107)
+	at org.springframework.util.ReflectionUtils.setField(ReflectionUtils.java:654)
+	at org.springframework.test.util.ReflectionTestUtils.setField(ReflectionTestUtils.java:203)
+	at org.springframework.test.util.ReflectionTestUtils.setField(ReflectionTestUtils.java:108)
+	at org.springframework.test.util.ReflectionTestUtils.setField(ReflectionTestUtils.java:92)
+	at com.example.demo.filter.RequestResponseLoggingFilterTest.setUp(RequestResponseLoggingFilterTest.java:47)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+com.example.demo.filter.RequestResponseLoggingFilterTest.shouldSkipLoggingForFavicon -- Time elapsed: 0 s <<< ERROR!
+java.lang.IllegalStateException: Could not access method or field: Can not set static final org.slf4j.Logger field com.example.demo.filter.RequestResponseLoggingFilter.log to org.slf4j.Logger$MockitoMock$v8JLeMl1
+	at org.springframework.util.ReflectionUtils.handleReflectionException(ReflectionUtils.java:107)
+	at org.springframework.util.ReflectionUtils.setField(ReflectionUtils.java:654)
+	at org.springframework.test.util.ReflectionTestUtils.setField(ReflectionTestUtils.java:203)
+	at org.springframework.test.util.ReflectionTestUtils.setField(ReflectionTestUtils.java:108)
+	at org.springframework.test.util.ReflectionTestUtils.setField(ReflectionTestUtils.java:92)
+	at com.example.demo.filter.RequestResponseLoggingFilterTest.setUp(RequestResponseLoggingFilterTest.java:47)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
+com.example.demo.filter.RequestResponseLoggingFilterTest.shouldHandleFilterChainExceptionsAndStillLog -- Time elapsed: 0.001 s <<< ERROR!
+java.lang.IllegalStateException: Could not access method or field: Can not set static final org.slf4j.Logger field com.example.demo.filter.RequestResponseLoggingFilter.log to org.slf4j.Logger$MockitoMock$v8JLeMl1
+	at org.springframework.util.ReflectionUtils.handleReflectionException(ReflectionUtils.java:107)
+	at org.springframework.util.ReflectionUtils.setField(ReflectionUtils.java:654)
+	at org.springframework.test.util.ReflectionTestUtils.setField(ReflectionTestUtils.java:203)
+	at org.springframework.test.util.ReflectionTestUtils.setField(ReflectionTestUtils.java:108)
+	at org.springframework.test.util.ReflectionTestUtils.setField(ReflectionTestUtils.java:92)
+	at com.example.demo.filter.RequestResponseLoggingFilterTest.setUp(RequestResponseLoggingFilterTest.java:47)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:565)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1604)
+
